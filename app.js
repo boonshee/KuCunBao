@@ -1,0 +1,1 @@
+console.log('库存宝V1');
